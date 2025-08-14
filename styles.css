@@ -1,0 +1,1300 @@
+/* General Reset */
+@font-face {
+    font-family: 'LyonArabicDisplay';
+    src: url('fonts/LyonArabicDisplay-Bold.otf') format('opentype'),
+         url('fonts/LyonArabicDisplay-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'LicensePlate';
+    src: url('fonts/License.otf') format('opentype'),
+         url('fonts/License.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Cairo', sans-serif;
+    user-select: none;
+}
+
+body {
+    background-color: #a09a9a;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Header Styles */
+.header {
+    text-align: center;
+    margin-bottom: 20px;
+    padding: 20px 0;
+    background-color: rgb(75, 70, 108);
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgb(251, 249, 249);
+}
+
+.header h1 {
+    color: #2c3e50;
+    font-size: 2.5rem;
+    font-weight: bold;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+/* Search Bar Styles */
+.search-bar {
+    background-color: #2c3e50;
+    padding: 15px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.search-bar input {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+    font-size: 18px;
+    background-color: #fcfeff;
+    color: rgb(13, 12, 12);
+}
+
+.search-bar input::placeholder {
+    color: #ffffff;
+}
+
+#searchButton {
+    background-color: #f6f7f8;
+    color: #181818;
+    border: none;
+    border-radius: 4px;
+    padding: 10px 20px;
+    margin-right: 15px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+#searchButton:hover {
+    background-color: #f8f9fa;
+    transform: translateY(-1px);
+}
+
+/* Size Sections Styles */
+.size-sections {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.size-section {
+    flex: 1;
+    background-color: white;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.size-section h2 {
+    color: #2c3e50;
+    margin-bottom: 15px;
+    text-align: center;
+    font-size: 18px;
+}
+
+.size-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.size-btn {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background-color: white;
+    color: #2c3e50;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.size-btn:hover {
+    background-color: #f8f9fa;
+}
+
+.size-btn.selected {
+    background-color: #2c3e50;
+    color: white;
+    border-color: #2c3e50;
+}
+
+/* Preview Section Styles */
+.preview-section {
+    background-color: white;
+    border-radius: 8px;
+    padding: 6px;
+}
+
+.preview-section h2 {
+    color: #2c3e50;
+    margin-bottom: 15px;
+    text-align: center;
+    font-size: 18px;
+}
+
+.product-info {
+    position: relative;
+}
+
+.preview-area {
+    min-height: 0px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px dashed #2c3e50;
+    border-radius: 4px;
+}
+
+.preview-image {
+    max-width: 100%;
+    height: auto;
+}
+
+.price-display {
+    width: 831px;
+    position: relative;
+    top: -25px;
+    left: -18px;
+    transform: translate(0%, -145%);
+    display: -webkit-inline-box;
+    height: 248px;
+}
+
+/* Product Display Styles */
+.product-display-yellow {
+    width: 300px;
+    height: 400px;
+    background-color: #fff6d6;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.product-display-yellow .main-price {
+    font-size: 8rem;
+    color: #ff0000;
+    font-weight: bold;
+    line-height: 1;
+}
+
+.product-display-yellow .crossed-price {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background-color: white;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 1.2rem;
+    text-decoration: line-through;
+    color: #666;
+}
+
+.product-display-yellow .weight {
+    font-size: 1.5rem;
+    color: #333;
+    text-align: center;
+    margin: 10px 0;
+}
+
+.product-display-yellow .store-label {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    font-size: 1.2rem;
+    color: #333;
+}
+
+/* Product Preview Styles */
+.product-preview.normal {
+    position: relative;
+    width: 800px;
+    height: 600px;
+    margin: 20px auto;
+}
+
+.normal .logo-image {
+    position: relative;
+    width: 100%;
+    height: auto;
+}
+
+.normal .product-data {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    font-family: Arial, sans-serif;
+    direction: rtl;
+    opacity: 1;
+    transition: opacity 0.3s ease-in-out;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.normal .product-name {
+    font-family: 'LyonArabicDisplay', sans-serif;
+    bottom: 690px;
+    right: 105px;
+}
+
+.normal .current-price {
+    top: -238px;
+    left: -69px;
+}
+
+.normal .original-price {
+    top: -70px;
+    right: 26px;
+}
+
+/* منتجات العروض */
+.product-preview.offer {
+    position: relative;
+    width: 802px;
+    height: 542px;
+    margin: 0px auto;
+    background-color: #FFE77A;
+}
+
+.offer .logo-image {
+    position: relative;
+    width: 100%;
+    height: 99%;
+}
+
+.offer .product-data {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: -7px;
+    left: 0;
+    font-family: Arial, sans-serif;
+    direction: rtl;
+    opacity: 1;
+    transition: opacity 0.3s ease-in-out;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.offer .product-name {
+    bottom: 455px;
+    right: 80px;
+}
+
+.offer .current-price {
+    top: -254px;
+    left: -132px;
+}
+
+.offer .original-price {
+    top: 202px;
+    right: 50px;
+}
+
+.product-name {
+    font-family: 'LyonArabicDisplay', sans-serif;
+    position: absolute;
+    text-align: left;
+    font-weight: bold;
+    color: #333;
+    font-size: 35px;
+    bottom: 434px;
+    right: 60px;
+}
+
+.current-price,
+.original-price,
+.price-tens,
+.price-units,
+.price-tens-1,
+.price-units-1,
+.quantity {
+    font-family: 'LicensePlate', sans-serif;
+}
+
+.current-price {
+    left: -50px;
+    position: relative;
+    font-size: 18px;
+    color: red;
+    top: -230px;
+    text-decoration: none;
+    margin-right: 20px;
+}
+
+.original-price {
+    font-size: 3px;
+    right: -45px;
+    position: relative;
+    top: 60px;
+    font-size: 18px;
+    color: black;
+    text-decoration: none;
+    margin-right: 20px;
+}
+
+/* المنتجات العادية */
+.normal .price-tens-1 {
+    position: absolute;
+    right: 78px;
+    font-size: 45px;
+    font-weight: bold;
+}
+
+.normal .price-units-1 {
+    position: absolute;
+    top: 1px;
+    right: -9px;
+    font-size: 45px;
+    font-weight: bold;
+}
+
+/* منتجات العروض */
+.offer .price-tens-1 {
+    position: absolute;
+    right: 52px;
+    font-size: 65px;
+    font-weight: bold;
+}
+
+.offer .price-units-1 {
+    font-size: 31px;
+    font-weight: bold;
+}
+
+.price-tens {
+    font-size: 345px;
+    font-weight: bold;
+}
+
+.price-units {
+    font-size: 50px;
+    font-weight: bold;
+}
+
+.price-separator {
+    position: absolute;
+    bottom: 97px;
+    right: 41px;
+    font-size: 1cm;
+    font-weight: normal;
+}
+
+/* الخضار العادية */
+.product-preview.normal.vegetables {
+    position: relative;
+    width: 800px;
+    height: 600px;
+    margin: 20px auto;
+}
+
+.product-preview.normal.vegetables .product-name {
+    position: absolute;
+    bottom: 440px;
+    right: 168px;
+    font-size: 49px;
+    font-weight: bold;
+    color: #333;
+}
+
+.product-preview.normal.vegetables .current-price {
+    top: 113px;
+    left: -288px;
+    position: relative;
+    font-size: 18px;
+    color: red;
+}
+
+.product-preview.normal.vegetables .original-price {
+    position: absolute;
+    top: 104px;
+    right: 27px;
+    font-size: 23px;
+    color: black;
+}
+
+.product-preview.normal.vegetables .price-tens {
+    position: absolute;
+    font-size: 380px;
+    font-weight: bold;
+    top: -331px;
+    right: 8px;
+}
+
+.product-preview.normal.vegetables .price-units {
+    position: absolute;
+    bottom: 77px;
+    right: -63px;
+    font-size: 54px;
+    font-weight: bold;
+}
+
+/* الخضار بعروض */
+.product-preview.offer.vegetables {
+    position: relative;
+    width: 802px;
+    height: 542px;
+    margin: 0px auto;
+    background-color: #FFE77A;
+}
+
+.product-preview.offer.vegetables .product-name {
+    position: absolute;
+    bottom: 425px;
+    right: 174px;
+    font-size: 47px;
+    font-weight: bold;
+    color: #333;
+}
+
+.product-preview.offer.vegetables .current-price {
+    margin: 10px;
+    top: -214px;
+    left: -148px;
+    position: relative;
+    font-size: 18px;
+    color: red;
+}
+
+.product-preview.offer.vegetables .original-price {
+    position: absolute;
+    top: 266px;
+    right: 454px;
+    font-size: 21px;
+    color: black;
+}
+
+.product-preview.offer.vegetables .price-tens {
+    font-size: 400px;
+    font-weight: bold;
+    position: absolute;
+    top: -100px;
+    right: 108px;
+}
+
+.product-preview.offer.vegetables .price-units {
+    position: absolute;
+    bottom: -180px;
+    right: 67px;
+    font-size: 70px;
+    font-weight: normal;
+}
+
+.product-name {
+    font-family: 'LyonArabicDisplay', sans-serif;
+    position: absolute;
+    text-align: left;
+    font-weight: bold;
+    color: #333;
+    font-size: 35px;
+    bottom: 434px;
+    right: 60px;
+}
+
+.current-price {
+    left: -50px;
+    position: relative;
+    font-size: 18px;
+    color: red;
+    top: -230px;
+    text-decoration: none;
+    margin-right: 20px;
+}
+
+.original-price {
+    font-size: 3px;
+    right: -45px;
+    position: relative;
+    top: 60px;
+    font-size: 18px;
+    color: black;
+    text-decoration: none;
+    margin-right: 20px;
+}
+
+/* المنتجات العادية */
+.normal .price-tens-1 {
+    top: 2px;
+    font-size: 45px;
+    font-weight: bold;
+}
+
+.normal .price-units-1 {
+    font-size: 660;
+    font-weight: bold;
+}
+
+/* منتجات العروض */
+.offer .price-tens-1 {
+    font-size: 33px;
+    font-weight: bold;
+}
+
+.offer .price-units-1 {
+    font-size: 33px;
+    font-weight: bold;
+}
+
+.price-tens {
+    font-size: 345px;
+    font-weight: bold;
+}
+
+.price-units {
+    font-size: 50px;
+    font-weight: bold;
+}
+
+.price-separator {
+    position: absolute;
+    bottom: 89px;
+    right: 42px;
+    font-size: 1cm;
+    font-weight: normal;
+}
+.price-display{
+    width: 765px;
+    position: relative;
+    top: -29px;
+    left: -52px;
+    transform: translate(0%, -145%);
+}
+
+/* الفواصل العشرية للخضار العادية */
+.product-preview.normal.vegetables .price-separator {
+    font-size: 1cm;
+    font-weight: normal;
+    position: relative;
+    top: 84px;
+    right: 10px;
+}
+
+/* الفواصل العشرية للخضار بعروض */
+.product-preview.offer.vegetables .price-separator {
+    font-size: 1cm;
+    font-weight: normal;
+    position: relative;
+    top: -13px;
+    right: 19px;
+}
+
+/* الفواصل العشرية للمنتجات العادية */
+.product-preview.normal:not(.vegetables) .price-separator {
+    position: absolute;
+    bottom: 187px;
+    right: 50px;
+    font-size: 2cm;
+    font-weight: normal;
+}
+
+/* الفواصل العشرية للمنتجات بعروض */
+.product-preview.offer:not(.vegetables) .price-separator {
+    font-size: 1cm;
+    font-weight: normal;
+}
+
+/* Base style for quantity */
+.quantity {
+    position: absolute;
+    font-weight: bold;
+    background-color: transparent;
+    padding: 0;
+    border-radius: 0;
+    min-width: 0;
+    text-align: center;
+    box-shadow: none;
+    z-index: 10;
+}
+
+.quantity::before {
+    content: none;
+}
+
+/* لون كمية المنتجات (غير الخضار) */
+.product-preview:not(.vegetables) .quantity {
+    color: #080808;
+}
+
+/* لون كمية الخضار */
+.product-preview.vegetables .quantity {
+    color: #0e0e0e;
+}
+
+/* Quantity positioning for Normal Products */
+.product-preview.normal:not(.vegetables) .quantity {
+    top: 250px;
+    right: 120px;
+    font-size: 45px;
+}
+
+/* Quantity positioning for Offer Products */
+.product-preview.offer:not(.vegetables) .quantity {
+    top: -596px;
+    right: 157px;
+    font-size: 221px;
+}
+
+/* Quantity positioning for Normal Vegetables */
+.product-preview.normal.vegetables .quantity {
+    top: -443px;
+    right: 161px;
+    font-size: 98px;
+}
+
+/* Quantity positioning for Offer Vegetables */
+.product-preview.offer.vegetables .quantity {
+    top: -448px;
+    right: 154px;
+    font-size: 98px;
+}
+
+/* قواعد الطباعة */
+@media print {
+    @page {
+        size: landscape;
+        margin: 0 !important;
+    }
+
+    /* تنسيقات خاصة لـ A3 */
+    @page A3 {
+        size: A3 landscape;
+        margin: 0 !important;
+    }
+    
+    .a3-size {
+        size: A3 landscape !important;
+    }
+
+    body {
+        background: none !important;
+        width: 100% !important;
+        height: 100% !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    body * {
+        visibility: hidden !important;
+        background: none !important;
+    }
+
+    .preview-area,
+    .preview-area * {
+        visibility: visible !important;
+        background-color: transparent !important;
+    }
+
+    .preview-area {
+        position: fixed !important;
+        left: 0 !important;
+        top: 0 !important;
+        bottom: 0 !important;
+        width: 100% !important;
+        height: 100% !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        border: none !important;
+    }
+
+    .product-preview {
+        width: 100% !important;
+        height: 100% !important;
+        transform: none !important;
+        page-break-inside: avoid !important;
+        print-color-adjust: exact !important;
+        -webkit-print-color-adjust: exact !important;
+    }
+
+    .logo-image {
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: contain !important;
+    }
+
+    .product-print-unit {
+        visibility: visible !important;
+        background-color: #90EE90 !important;
+        color: #000000 !important;
+        font-weight: bold !important;
+        font-size: 28px !important;
+        padding: 10px 5px !important;
+        border-radius: 10px !important;
+        writing-mode: vertical-rl !important;
+        text-orientation: mixed !important;
+        text-align: center !important;
+        position: absolute !important;
+        top: 250px !important;
+        right: 200px !important;
+        z-index: 10;
+    }
+
+    .price-separator {
+        font-size: 2cm;
+        font-weight: normal;
+        position: absolute;
+        bottom: 96px;
+        right: 40px;
+    }
+}
+
+/* تنسيقات خاصة بالطباعة لحجم A3 */
+@media print and (min-width: 297mm) and (min-height: 420mm) {
+    .product-preview {
+        width: 800px !important;
+        height: 600px !important;
+        transform: scale(1) !important;
+        margin: 0 auto !important;
+        position: relative !important;
+    }
+
+    .product-name {
+        position: absolute !important;
+        font-size: inherit !important;
+        top: auto !important;
+        right: auto !important;
+        bottom: auto !important;
+        left: auto !important;
+    }
+
+    .price-display {
+        position: relative !important;
+        width: 765px !important;
+        top: -29px !important;
+        left: -52px !important;
+        transform: translate(0%, -145%) !important;
+    }
+
+    .current-price,
+    .original-price,
+    .price-tens,
+    .price-units,
+    .price-separator,
+    .quantity {
+        position: absolute !important;
+        font-size: inherit !important;
+        top: auto !important;
+        right: auto !important;
+        bottom: auto !important;
+        left: auto !important;
+    }
+
+    .logo-image {
+        width: 100% !important;
+        height: auto !important;
+        max-width: 800px !important;
+    }
+
+    /* Normal product positioning */
+    .product-preview.normal:not(.vegetables) .product-name {
+        bottom: 689px !important;
+        right: 394px !important;
+    }
+
+    .product-preview.normal:not(.vegetables) .current-price {
+        top: 28px !important;
+        left: -334px !important;
+    }
+
+    .product-preview.normal:not(.vegetables) .original-price {
+        top: -10px !important;
+        right: -112px !important;
+    }
+
+    .product-preview.normal:not(.vegetables) .price-tens {
+        font-size: 529px !important;
+        top: -477px !important;
+        right: 93px !important;
+    }
+
+    .product-preview.normal:not(.vegetables) .price-units {
+        font-size: 94px !important;
+        right: -72px !important;
+        top: -49px !important;
+    }
+
+    /* Offer product positioning */
+    .product-preview.offer:not(.vegetables) .product-name {
+        bottom: 689px !important;
+        right: 88px !important;
+        font-size: 38px !important;
+    }
+
+    .product-preview.offer:not(.vegetables) .current-price {
+        top: -59px !important;
+        left: -314px !important;
+    }
+
+    .product-preview.offer:not(.vegetables) .original-price {
+        top: 131px !important;
+        right: -65px !important;
+    }
+
+    .product-preview.offer:not(.vegetables) .price-tens {
+        font-size: 527px !important;
+        top: -478px !important;
+        right: 42px !important;
+    }
+
+    .product-preview.offer:not(.vegetables) .price-units {
+        font-size: 50px !important;
+        right: -24px !important;
+        top: 82px !important;
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .size-sections {
+        flex-direction: column;
+    }
+
+    .size-buttons {
+        flex-direction: column;
+    }
+
+    .size-btn {
+        width: 100%;
+    }
+}
+
+/* المنتجات العادية بدون خضار */
+.product-preview.normal:not(.vegetables) .product-name {
+    bottom: 689px;
+    right: 394px;
+}
+
+.product-preview.normal:not(.vegetables) .current-price {
+    top: 28px;
+    left: -334px;
+}
+
+.product-preview.normal:not(.vegetables) .original-price {
+    top: -10px;
+    right: -112px;
+}
+
+.product-preview.normal:not(.vegetables) .price-tens {
+    font-size: 529px;
+    position: absolute;
+    top: -477px;
+    right: 93px;
+}
+
+.product-preview.normal:not(.vegetables) .price-units {
+    font-size: 94px;
+    position: absolute;
+    right: -72px;
+    top: -49px;
+}
+
+/* الخضار العادية */
+.product-preview.normal.vegetables .product-name {
+    bottom: 663px;
+    right: 304px;
+    font-size: 61px;
+}
+
+.product-preview.normal.vegetables .current-price {
+    top: -38px;
+    left: -294px;
+}
+
+.product-preview.normal.vegetables .original-price {
+    top: 108px;
+    right: 467px;
+}
+
+.product-preview.normal.vegetables .price-tens {
+    position: absolute;
+    top: -306px;
+    right: 4px;
+    font-size: 371px;
+    font-weight: bold;
+}
+
+.product-preview.normal.vegetables .price-units {
+    position: absolute;
+    right: -83px;
+    font-size: 54px;
+    font-weight: bold;
+}
+
+/* منتجات العروض بدون خضار */
+.product-preview.offer:not(.vegetables) .product-name {
+    bottom: 689px;
+    right: 88px;
+    font-size: 38px;
+}
+
+.product-preview.offer:not(.vegetables) .current-price {
+    top: -59px;
+    left: -314px;
+}
+
+.product-preview.offer:not(.vegetables) .original-price {
+    top: 131px;
+    right: -65px;
+}
+
+.product-preview.offer:not(.vegetables) .price-tens {
+    font-size: 527px;
+    position: absolute;
+    top: -478px;
+    right: 42px;
+}
+
+.product-preview.offer:not(.vegetables) .price-units {
+    font-size: 50px;
+    position: absolute;
+    right: -24px;
+    top: 82px;
+}
+
+/* الخضار بعروض */
+.product-preview.offer.vegetables .product-name {
+    bottom: 668px;
+    right: 299px;
+    font-size: 62px;
+}
+
+.product-preview.offer.vegetables .current-price {
+    margin: 10px;
+    top: -26px;
+    left: -215px;
+}
+
+.product-preview.offer.vegetables .original-price {
+    top: 231px;
+    right: 509px;
+}
+
+.product-preview.offer.vegetables .price-tens {
+    font-size: 456px;
+    font-weight: bold;
+    position: absolute;
+    top: -499px;
+    right: 25px;
+}
+
+.product-preview.offer.vegetables .price-units {
+    position: absolute;
+    bottom: 141px;
+    right: -65px;
+    font-size: 70px;
+    font-weight: bold;
+}
+
+/* أحجام الأسعار الأصلية للخضار */
+.normal.vegetables .price-tens-1 {
+    position: absolute;
+    top: 104px;
+    right: 27px;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.normal.vegetables .price-units-1 {
+    position: absolute;
+    right: -16px;
+    top: 107px;
+    font-size: 21px;
+    font-weight: bold;
+}
+
+.offer.vegetables .price-tens-1 {
+    position: absolute;
+    right: 30px;
+    top: -5px;
+    font-size: 33px;
+    font-weight: bold;
+}
+
+.offer.vegetables .price-units-1 {
+    position: absolute;
+    right: -18px;
+    top: -4px;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.product-preview {
+    padding: 0 !important;
+    margin: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+}
+
+.product-data {
+    padding: 0 !important;
+    margin: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+}
+
+/* أنماط المنتجات العادية */
+.product-preview .product-name {
+    width: 300px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    padding: 5px;
+    text-align: center;
+    direction: rtl;
+    font-weight: bold;
+    margin-right: 15px;
+    position: absolute;
+    top: -746px;
+    right: 96px;
+    font-size: 35px;
+}
+
+.product-preview .product-data {
+    position: relative;
+}
+
+.product-preview .logo-image {
+    width: 100%;
+    height: auto;
+}
+
+.product-preview .price-display {
+    width: 765px;
+    position: relative;
+    top: 0;
+    left: 0;
+    transform: translate(0%, -145%);
+}
+
+/* أنماط المنتجات الصغيرة */
+.product-preview.small .product-name {
+    top: -976px !important;
+    right: 263px !important;
+    font-size: 18px !important;
+}
+
+.product-preview.small .logo-image {
+    max-width: 600px !important;
+}
+
+.product-preview.small .price-display {
+    transform: translate(0%, -135%) !important;
+}
+
+/* أنماط الخضار */
+.product-preview.vegetables .product-name {
+    top: -500px !important;
+    right: 96px !important;
+    font-size: 22px !important;
+}
+
+.product-preview.vegetables .logo-image {
+    max-width: 800px !important;
+}
+
+.product-preview.vegetables .price-display {
+    transform: translate(0%, -120%) !important;
+}
+
+/* =================================
+   تنسيقات المنتجات الصغيرة
+   ================================= */
+
+/* المنتجات الصغيرة بدون عرض */
+.product-preview.small:not(.offer) {
+    position: relative;
+    width: 600px;
+    height: 400px;
+    margin: 20px auto;
+}
+
+.product-preview.small:not(.offer) .product-name {
+    position: absolute;
+    bottom: 550px;
+    right: 76px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+}
+
+.product-preview.small:not(.offer) .current-price {
+    top: -180px;
+    left: -250px;
+    position: relative;
+    font-size: 16px;
+    color: red;
+}
+
+.product-preview.small:not(.offer) .original-price {
+    top: -192px;
+    right: 72px;
+    font-size: 16px;
+    color: black;
+}
+
+.product-preview.small:not(.offer) .price-tens {
+    font-size: 134px;
+    font-weight: bold;
+    position: absolute;
+    top: -475px;
+    right: 143px;
+}
+
+.product-preview.small:not(.offer) .price-units {
+    position: absolute;
+    TOP: -389px;
+    right: 73px;
+    font-size: 45px;
+    font-weight: bold;
+}
+
+.product-preview.small:not(.offer) .price-separator {
+    position: absolute;
+    bottom: 585px;
+    right: 135px;
+    font-size: 0.8cm;
+    font-weight: bold;
+}
+
+/* المنتجات الصغيرة بعرض */
+.product-preview.small.offer {
+    position: relative;
+    width: 600px;
+    height: 400px;
+    margin: 20px auto;
+    background-color: #f5f5f5;
+}
+
+.product-preview.small.offer .product-name {
+    position: absolute;
+    bottom: 550px;
+    right: 76px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+}
+
+.product-preview.small.offer .current-price {
+    top: -180px;
+    left: -250px;
+    position: relative;
+    font-size: 16px;
+    color: red;
+}
+
+.product-preview.small.offer .original-price {
+    position: absolute;
+    top: 200px;
+    right: 350px;
+    font-size: 16px;
+    color: black;
+}
+
+.product-preview.small.offer .price-tens {
+    font-size: 124px;
+    font-weight: bold;
+    position: absolute;
+    top: -562px;
+    right: 123px;
+}
+
+.product-preview.small.offer .price-units {
+    position: absolute;
+    bottom: 120px;
+    right: -45px;
+    font-size: 45px;
+    font-weight: bold;
+}
+
+.product-preview.small.offer .price-separator {
+    position: absolute;
+    bottom: 120px;
+    right: 35px;
+    font-size: 0.8cm;
+    font-weight: normal;
+}
+
+/* تنسيقات الكمية للمنتجات الصغيرة */
+.product-preview.small:not(.offer) .quantity {
+    top: -350px;
+    right: 120px;
+    font-size: 70px;
+}
+
+.product-preview.small.offer .quantity {
+    top: -350px;
+    right: 120px;
+    font-size: 70px;
+}
+
+/* تنسيقات أسعار المنتجات الصغيرة */
+.product-preview.small .price-tens-1 {
+    TOP: -367px;
+    RIGHT: 148px;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.product-preview.small .price-units-1 {
+    TOP: -366px;
+    RIGHT: 101px;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+/* للمنتجات بالحجم الوسط وبدون عرض */
+.product.medium:not(.on-sale) {
+  border: 1px solid blue;
+}
+
+/* للمنتجات بالحجم الكبير وبدون عرض */
+.product.large:not(.on-sale) {
+  border: 1px solid green;
+}
+
+/* للمنتجات بالحجم الوسط التي عليها عرض */
+.product.medium.on-sale {
+  border: 2px dashed orange;
+}
+
+/* للمنتجات بالحجم الكبير التي عليها عرض */
+.product.large.on-sale {
+  border: 2px dashed red;
+}
